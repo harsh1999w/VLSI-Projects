@@ -1,4 +1,4 @@
-# VLSI-Projects - RTL Design using Verilog
+# VLSI-Projects - RTL Design and Verification using Verilog
 
 This repository contains my VLSI lab projects in Verilog, designed and verified on EDA Playground.
 
