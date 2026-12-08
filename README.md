@@ -27,8 +27,15 @@ This repository contains my VLSI lab projects in Verilog, designed and verified 
 - Tool: EDA Playground
 - Verified with Testbench & EPWave waveform
 
-## Project 5: 101 Sequence Detector (Overlapping)
-- Designed Mealy FSM for 101 overlapping detection
-- File: seq_101_detector.v
-- Tool: EDA Playground / EPWave
-- Verified with simulation
+## Project 5: 101 Sequence Detector
+- Implemented using FSM / Behavioral modeling
+- Files: seq_detector_101.v
+- Tool: EDA Playground
+- Verified with Testbench - all overlapping sequences checked
+
+## Project 6: Synchronized FIFO
+- Designed Synchronized FIFO with single clock domain
+- Implemented Full, Empty flag handling and pointer logic
+- Files: sync_fifo.v
+- Tool: EDA Playground (Icarus Verilog) / EPWave
+- Verified with simulation and waveforms
